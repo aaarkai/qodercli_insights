@@ -1,0 +1,493 @@
+{
+  "global": {
+    "total_sessions": 5,
+    "total_messages": 558,
+    "total_user_messages": 172,
+    "total_assistant_messages": 346,
+    "total_tool_calls": 158,
+    "total_tool_errors": 5,
+    "date_range": {
+      "start": "2026-03-29",
+      "end": "2026-03-30"
+    },
+    "active_days": 2,
+    "messages_per_day": 279.0
+  },
+  "sessions": [
+    {
+      "id": "5a9de27d-8a4a-4d75-81bd-1324ef5f86fb",
+      "title": "5a9de27d",
+      "created_at": 1774845700828,
+      "updated_at": 1774845763934,
+      "message_count": 8,
+      "user_messages": 0,
+      "assistant_messages": 0,
+      "meta_messages": 8,
+      "tool_calls": 0,
+      "model_calls": 0,
+      "tools_used": {},
+      "tool_errors": 0,
+      "languages": {},
+      "user_intents": {},
+      "response_times": [],
+      "time_of_day": {},
+      "session_type": "quick-question",
+      "friction_events": [],
+      "win_events": [],
+      "context_usage_ratio": 0,
+      "has_subagents": false,
+      "subagent_count": 0
+    },
+    {
+      "id": "91566f23-9612-4c15-95a0-2e6987235640",
+      "title": "91566f23",
+      "created_at": 1774785590653,
+      "updated_at": 1774785602333,
+      "message_count": 3,
+      "user_messages": 0,
+      "assistant_messages": 0,
+      "meta_messages": 3,
+      "tool_calls": 0,
+      "model_calls": 0,
+      "tools_used": {},
+      "tool_errors": 0,
+      "languages": {},
+      "user_intents": {},
+      "response_times": [],
+      "time_of_day": {},
+      "session_type": "quick-question",
+      "friction_events": [],
+      "win_events": [],
+      "context_usage_ratio": 0,
+      "has_subagents": false,
+      "subagent_count": 0
+    },
+    {
+      "id": "ae8d6d52-79a4-4c54-a687-6294c7c4304e",
+      "title": "Implement qodercli insights skill",
+      "created_at": 1774785653426,
+      "updated_at": 1774841715613,
+      "message_count": 406,
+      "user_messages": 132,
+      "assistant_messages": 247,
+      "meta_messages": 26,
+      "tool_calls": 119,
+      "model_calls": 103,
+      "tools_used": {
+        "WebFetch": 8,
+        "Glob": 2,
+        "Skill": 3,
+        "Bash": 62,
+        "AskUserQuestion": 1,
+        "EnterSpecMode": 1,
+        "Task": 8,
+        "Write": 9,
+        "ExitSpecMode": 1,
+        "TodoWrite": 11,
+        "Read": 8,
+        "Edit": 5
+      },
+      "tool_errors": 5,
+      "languages": {
+        "bash": 8,
+        "markdown": 20,
+        "yaml": 6,
+        "python": 7,
+        "json": 4,
+        "html": 2,
+        "shell": 8
+      },
+      "user_intents": {
+        "code-help": 3,
+        "plugin-installation": 2,
+        "other": 7,
+        "troubleshooting": 1
+      },
+      "response_times": [
+        24.729,
+        11.378,
+        16.802,
+        3.889,
+        89.265,
+        7.099,
+        20.519,
+        349.425,
+        12.235,
+        42.322,
+        56.785,
+        52.825,
+        24.386,
+        12.941,
+        3.277,
+        36.819,
+        27.399,
+        63.5,
+        24.809,
+        53.514,
+        5.691,
+        4.916,
+        5.431,
+        3.249,
+        4.33,
+        4.078,
+        6.537,
+        37.98,
+        3.84,
+        11.396,
+        4.978,
+        12.293,
+        4.115,
+        3.652,
+        4.264,
+        4.281,
+        3.536,
+        5.464,
+        6.912,
+        14.907,
+        3.655,
+        4.472,
+        4.873,
+        8.735,
+        4.066,
+        54.959,
+        15.326,
+        7.444,
+        5.767,
+        5.953,
+        4.231,
+        8.097,
+        7.206,
+        15.532,
+        7.505,
+        23.679,
+        6.786,
+        5.833,
+        6.698,
+        26.969,
+        10.798,
+        7.04,
+        6.508,
+        22.55,
+        12.727,
+        11.089,
+        6.637,
+        21.374,
+        29.85,
+        4.358,
+        46.411,
+        13.195,
+        5.119,
+        3.981,
+        4.139,
+        83.185,
+        14.639,
+        24.412,
+        11.144,
+        33.671,
+        3.759,
+        6.408,
+        56.702,
+        9.781,
+        94.75,
+        8.983,
+        15.332,
+        11.507,
+        159.521,
+        12.103,
+        18.554,
+        36.522,
+        8.163,
+        878.763,
+        32.12,
+        1.19
+      ],
+      "time_of_day": {
+        "2": 25,
+        "3": 91,
+        "12": 16
+      },
+      "session_type": "multi-task",
+      "friction_events": [
+        {
+          "type": "tool-error",
+          "category": "file-not-found",
+          "detail": "cannot access search path /Users/kai/dev/work_content/qodercli_insights/.qoder/skills: stat /Users/k"
+        },
+        {
+          "type": "tool-error",
+          "category": "other",
+          "detail": "no files found matching the pattern"
+        },
+        {
+          "type": "tool-error",
+          "category": "interrupted",
+          "detail": "tool call interrupted"
+        },
+        {
+          "type": "tool-error",
+          "category": "interrupted",
+          "detail": "tool call interrupted"
+        },
+        {
+          "type": "tool-error",
+          "category": "other",
+          "detail": "{\"isQueued\":true,\"modelKey\":\"q35model_preview\",\"queueCount\":178,\"queueType\":\"slow\",\"serviceAvailable"
+        }
+      ],
+      "win_events": [
+        {
+          "type": "file-creation",
+          "detail": "Created/edited 14 files"
+        },
+        {
+          "type": "high-impact",
+          "detail": "High-volume session: 139 tool calls, 5 errors"
+        }
+      ],
+      "context_usage_ratio": 0.5173888888888889,
+      "has_subagents": true,
+      "subagent_count": 8
+    },
+    {
+      "id": "d4af4da0-ae32-43b1-973a-16533ef82f04",
+      "title": "QoderCLI Skills 开发计划",
+      "created_at": 1774845765149,
+      "updated_at": 1774847063125,
+      "message_count": 139,
+      "user_messages": 40,
+      "assistant_messages": 99,
+      "meta_messages": 0,
+      "tool_calls": 39,
+      "model_calls": 38,
+      "tools_used": {
+        "Read": 4,
+        "Task": 3,
+        "EnterSpecMode": 1,
+        "AskUserQuestion": 1,
+        "Write": 7,
+        "ExitSpecMode": 1,
+        "TodoWrite": 8,
+        "Bash": 13,
+        "Edit": 1
+      },
+      "tool_errors": 0,
+      "languages": {
+        "html": 4,
+        "css": 5,
+        "json": 6,
+        "yaml": 1,
+        "lang": 1,
+        "markdown": 3,
+        "python": 4
+      },
+      "user_intents": {
+        "code-help": 1,
+        "other": 1
+      },
+      "response_times": [
+        21.103,
+        67.489,
+        55.75,
+        53.201,
+        147.799,
+        20.035,
+        7.764,
+        5.298,
+        3.1,
+        6.931,
+        5.004,
+        6.615,
+        64.745,
+        4.605,
+        10.172,
+        3.587,
+        39.209,
+        4.063,
+        33.437,
+        7.738,
+        3.525,
+        2.937,
+        6.204,
+        3.897,
+        3.231,
+        12.86,
+        2.841,
+        4.732,
+        11.71,
+        5.754,
+        3.945,
+        3.753,
+        2.958,
+        6.181,
+        2.893,
+        3.994,
+        57.385
+      ],
+      "time_of_day": {
+        "4": 15,
+        "5": 25
+      },
+      "session_type": "multi-task",
+      "friction_events": [],
+      "win_events": [
+        {
+          "type": "file-creation",
+          "detail": "Created/edited 8 files"
+        }
+      ],
+      "context_usage_ratio": 0.5059,
+      "has_subagents": true,
+      "subagent_count": 3
+    },
+    {
+      "id": "f2fe3991-0beb-47d5-9fd1-72e137d68eb2",
+      "title": "f2fe3991",
+      "created_at": 1774838830084,
+      "updated_at": 1774838830085,
+      "message_count": 2,
+      "user_messages": 0,
+      "assistant_messages": 0,
+      "meta_messages": 2,
+      "tool_calls": 0,
+      "model_calls": 0,
+      "tools_used": {},
+      "tool_errors": 0,
+      "languages": {},
+      "user_intents": {},
+      "response_times": [],
+      "time_of_day": {},
+      "session_type": "quick-question",
+      "friction_events": [],
+      "win_events": [],
+      "context_usage_ratio": 0,
+      "has_subagents": false,
+      "subagent_count": 0
+    }
+  ],
+  "aggregated": {
+    "tool_distribution": {
+      "Bash": 75,
+      "TodoWrite": 19,
+      "Write": 16,
+      "Read": 12,
+      "Task": 11,
+      "WebFetch": 8,
+      "Edit": 6,
+      "Skill": 3,
+      "Glob": 2,
+      "AskUserQuestion": 2,
+      "EnterSpecMode": 2,
+      "ExitSpecMode": 2
+    },
+    "error_distribution": {
+      "other": 2,
+      "interrupted": 2,
+      "file-not-found": 1
+    },
+    "intent_distribution": {
+      "other": 8,
+      "code-help": 4,
+      "plugin-installation": 2,
+      "troubleshooting": 1
+    },
+    "session_type_distribution": {
+      "quick-question": 3,
+      "multi-task": 2
+    },
+    "language_distribution": {
+      "markdown": 23,
+      "python": 11,
+      "json": 10,
+      "bash": 8,
+      "shell": 8,
+      "yaml": 7,
+      "html": 6,
+      "css": 5,
+      "lang": 1
+    },
+    "response_time_percentiles": {
+      "median": 8.1,
+      "avg": 28.2,
+      "p90": 55.8
+    },
+    "time_of_day_raw": {
+      "2": 25,
+      "3": 91,
+      "12": 16,
+      "4": 15,
+      "5": 25
+    },
+    "multi_clauding": {
+      "overlap_events": 1,
+      "sessions_involved": 2,
+      "message_percentage": 73.3
+    },
+    "top_projects": [
+      {
+        "name": "5a9de27d",
+        "sessions": 1
+      },
+      {
+        "name": "91566f23",
+        "sessions": 1
+      },
+      {
+        "name": "Implement qodercli insights skill",
+        "sessions": 1
+      },
+      {
+        "name": "QoderCLI Skills 开发计划",
+        "sessions": 1
+      },
+      {
+        "name": "f2fe3991",
+        "sessions": 1
+      }
+    ],
+    "friction_summary": [
+      {
+        "category": "file-not-found",
+        "count": 0,
+        "examples": [
+          "cannot access search path /Users/kai/dev/work_content/qodercli_insights/.qoder/s"
+        ]
+      },
+      {
+        "category": "other",
+        "count": 0,
+        "examples": [
+          "no files found matching the pattern",
+          "{\"isQueued\":true,\"modelKey\":\"q35model_preview\",\"queueCount\":178,\"queueType\":\"slo"
+        ]
+      },
+      {
+        "category": "interrupted",
+        "count": 0,
+        "examples": [
+          "tool call interrupted",
+          "tool call interrupted"
+        ]
+      }
+    ],
+    "wins_summary": [
+      {
+        "type": "file-creation",
+        "detail": "Created/edited 14 files",
+        "session_id": "ae8d6d52-79a4-4c54-a687-6294c7c4304e",
+        "session_title": "Implement qodercli insights skill"
+      },
+      {
+        "type": "high-impact",
+        "detail": "High-volume session: 139 tool calls, 5 errors",
+        "session_id": "ae8d6d52-79a4-4c54-a687-6294c7c4304e",
+        "session_title": "Implement qodercli insights skill"
+      },
+      {
+        "type": "file-creation",
+        "detail": "Created/edited 8 files",
+        "session_id": "d4af4da0-ae32-43b1-973a-16533ef82f04",
+        "session_title": "QoderCLI Skills 开发计划"
+      }
+    ]
+  }
+}
